@@ -32,6 +32,7 @@
     "client.BattleOverlayMixin",
     "client.BattleTargetSelectionMixin",
     "client.ClientPlayerActionRequestsMixin",
+    "client.ClientBattleMixin",
     "client.InteractionWheelGuiFactoryMixin",
     "client.PartySendBindingMixin",
     "client.TargetTileMixin"
